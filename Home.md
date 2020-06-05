@@ -1,0 +1,29 @@
+Welcome to the MAMC.Readiness wiki!
+
+The structure of this application is going to be built using some industry best practices. If you want to get caught up on these you could follow along with this training series on YouTube by Tim Curry. https://www.youtube.com/playlist?list=PLLWMQd6PeGY0bEMxObA6dtYXuJOGfxSPx
+
+We're obviously not building the same application and not doing everything the same way. We'll try to keep track of those changes here in this Wiki. 
+
+
+First thing I'm to admit to is that I changed the connection to the database. 
+
+1. TimCo Retail Manager Course Introduction - A Full Start to finish course: 
+  No changes or additions.
+1. Setting Up a GitHub Repository - A TimCo Retail Manager Video
+    1. Our code will be here: https://github.com/IAmSequestered/MAMC.Readiness
+    1. Some of the other conventions will be changed. We'll try and keep track of those too. 
+     
+    1. We will also be using SVN so we'll put the documentation here on how we're doing that and why. 
+1. Creating a WebAPI with Authentication - A TimCo Retail Manager Video
+    1. Notable Changes
+        1. The database connection string was changed from the default to Readyness01_Context
+        1. Code was changed to use a different connection string
+            1. DefaultConnection changed to Readyness01_Context
+            1. We'll be adding WhichConnectionToUse in the near future. 
+            1. As part of the above mentioned change, we're going to move the connection strings to an external file. This is so we can exclude that file with its security information from source control. That hasn't been done yet.
+        1. The way Tim, the course author, created the application it keeps the authentication tables in the same database and it uses the same database context as the rest of the application. We'll create a new context for the authentication information shortly.
+        1. Before moving forward we're also going to be adding the SystemSettings feature to the application.
+          1. We won't be  
+
+1. Configuring Swagger in WebAPI - A TimCo Retail Manager Video
+    1. Haven't done it yet but we're going to including Tims recommended changes.
