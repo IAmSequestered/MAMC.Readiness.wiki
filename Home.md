@@ -32,3 +32,4 @@ First thing I'm to admit to is that I changed the connection to the database.
     1. Did it like the video except I put in the Programmability folder and then put the Stored Procedures folder under that.
 
 1. WPF with MVVM Project Setup - A TimCo Retail Manager Video
+    1. Ain't going to actually do the WPF project. I'm creating a web only application so I'll probably have to do this with an MVC project. I'll see if Tim has another lesson I can substitute for this one. That or make my own?!
