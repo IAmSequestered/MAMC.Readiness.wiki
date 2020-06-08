@@ -26,4 +26,9 @@ First thing I'm to admit to is that I changed the connection to the database.
           1. We won't be  
 
 1. Configuring Swagger in WebAPI - A TimCo Retail Manager Video
-    1. Haven't done it yet but we're going to including Tims recommended changes.
+    1. Changes be done.
+
+1. SQL Database Project - A TimCo Retail Manager Video
+    1. Did it like the video except I put in the Programmability folder and then put the Stored Procedures folder under that.
+
+1. WPF with MVVM Project Setup - A TimCo Retail Manager Video
