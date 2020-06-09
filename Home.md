@@ -32,6 +32,6 @@ First thing I'm to admit to is that I changed the connection to the database.
     1. Did it like the video except I put in the Programmability folder and then put the Stored Procedures folder under that.
 
 1. WPF with MVVM Project Setup - A TimCo Retail Manager Video
-    Ain't going to actually do the WPF project. I'm creating a web only application so I'll probably have to do this with an MVC project. 
+    1. Ain't going to actually do the WPF project. I'm creating a web only application so I'll probably have to do this with an MVC project. 
     1. [Introduction to ASP.NET MVC in C#: Basics, Advanced Topics, Tips, Tricks, Best Practices, and More](https://www.youtube.com/watch?v=phyV-OQNeRM)
-    Don't get too carried away with routing discussion in this tutorial. When we move to .NET Core it changes. It's not that you won't need it between now and then but I can help with that part instead of you spending your time learning something that will be replaced shortly. The part about Java Script, including the part about RenderSection in the _Layout.cshtml file.
+        1. Don't get too carried away with routing discussion in this tutorial. When we move to .NET Core it changes. It's not that you won't need it between now and then but I can help with that part instead of you spending your time learning something that will be replaced shortly. The part about Java Script, including the part about RenderSection in the _Layout.cshtml file is something I didn't know about until I re-watched this.
